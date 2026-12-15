@@ -1,0 +1,5 @@
+sort_order,loan_to_income,loans,default_rate_pct
+1,up to 10%,9023,11.8
+2,10-20%,10325,14.9
+3,20-30%,5277,22.0
+4,over 30%,3212,71.0

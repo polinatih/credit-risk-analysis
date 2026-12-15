@@ -1,0 +1,5 @@
+sort_order,income_group,loans,default_rate_pct
+1,low (up to 30k),3660,45.2
+2,mid (30-60k),12189,23.8
+3,high (60-100k),8359,13.7
+4,very high (over 100k),3629,9.8

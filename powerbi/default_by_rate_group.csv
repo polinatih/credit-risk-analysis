@@ -1,0 +1,5 @@
+sort_order,rate_group,loans,default_rate_pct
+1,up to 8%,7374,8.8
+2,8-12%,9811,15.5
+3,12-16%,8970,31.4
+4,over 16%,1682,63.0
